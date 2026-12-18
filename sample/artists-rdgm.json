@@ -1,0 +1,10 @@
+{
+  "source": "Demo: playlists públicas RDGM no Spotify (43 playlists, dez/2026)",
+  "note": "Amostra de semente para o MVP; a lista completa mora no mapa RDGM.",
+  "clusters": {
+    "indie_taiwanes_chines": ["Leo王", "蛋堡 Soft Lipa", "9m88", "YELLOW黃宣", "告五人", "deca joins", "老王樂隊", "Cosmos People", "ABAO 阿爆", "Matzka", "陳嫺靜", "Wang Feng", "Leah Dou", "Song Dongye", "Xu Wei"],
+    "baiano_brasileiro": ["Luedji Luna", "Xênia França", "BaianaSystem", "Gilsons", "Liniker", "Céu", "Diogo Nogueira", "Chico César", "Bixiga 70", "Boogarins"],
+    "musica_medicina": ["Alex Serra", "Nanan", "LUIZGA", "Jana Luna", "Danit", "Deva Premal", "Nicola Cruz", "Rodrigo Gallardo", "Yawanawa", "Fatoumata Diawara"],
+    "chill_internacional": ["FKJ", "Khruangbin", "Men I Trust", "Parcels", "Skinshape", "L'Impératrice", "Vulfpeck", "HYUKOH", "PiXXiE", "AnnenMayKantereit"]
+  }
+}
